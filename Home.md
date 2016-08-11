@@ -1,4 +1,4 @@
-This application was created in order to help people in extreme situatuion.
+This application was created in order to help people in extreme situation.
 It provides the following functionality:
  - QR code creation based on the current user location.
  - Sharing the link on openstreetmap.org with your location
